@@ -1,0 +1,16 @@
+
+.jumbotron {
+padding-top: 6rem;
+background-image: url(img/gitar.jpg);
+background-color: #e2edff;
+background-size: contain;
+background-attachment: fixed;
+}
+
+#projects {
+  background-color: #e2edff;
+}
+
+section {
+  padding-top: 5rem;
+}
